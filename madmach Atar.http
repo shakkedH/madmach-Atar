@@ -1,0 +1,11 @@
+@madmach_Atar_HostAddress = http://localhost:5255
+
+GET {{madmach_Atar_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{madmach_Atar_HostAddress}}/todos/1
+Accept: application/json
+
+###
