@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Brownie Ingredients</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav>
+    <a href="Home_page.html">Home</a>
+    <a href="Ingredients_page.html">Ingredients</a>
+    <a href="Instructions_page.html">Instructions</a>
+  </nav>
+
+  <div id="main_stuff">
+    <h1>Ingredients Calculator</h1>
+    <h2 id="size-title">Medium Batch (32 Brownies)</h2>
+    <hr>
+
+    <img src="images/ingredients.jpg" alt="Chocolate, butter, flour, and eggs" width="380" height="240">
+
+    <div id="size-selector">
+      <h3>Choose Your Serving Size:</h3>
+      <button onclick="setSize(0.5, 'Small Batch (16 Brownies)')">Small (16)</button>
+      <button onclick="setSize(1, 'Medium Batch (32 Brownies)')">Medium (32)</button>
+      <button onclick="setSize(1.5, 'Large Batch (48 Brownies)')">Large (48)</button>
+    </div>
+
+    <table>
+      <tr>
+        <th>Ingredient</th>
+        <th>Amount</th>
+      </tr>
+
+      <tr>
+        <td>Unsalted Butter</td>
+        <td id="butter">115 g</td>
+      </tr>
+
+      <tr>
+        <td>White Sugar</td>
+        <td id="sugar">200 g</td>
+      </tr>
+
+      <tr>
+        <td>Large Eggs</td>
+        <td id="eggs">2</td>
+      </tr>
+
+      <tr>
+        <td>Cocoa Powder</td>
+        <td id="cocoa">35 g</td>
+      </tr>
+
+      <tr>
+        <td>All-Purpose Flour</td>
+        <td id="flour">65 g</td>
+      </tr>
+
+      <tr>
+        <td>Chocolate Chips</td>
+        <td id="chips">90 g</td>
+      </tr>
+    </table>
+
+    <p>
+      Got everything measured? Please head to the <a href="Instructions_page.html">hoof-by-hoof Instructions and slay that dragon!</a>
+    </p>
+  
+  </div>
+
+  <script>
+    function setSize(multiplier, label){
+      document.getElementById("size-title").innerText = label;
+      document.getElementById("butter").innerText = (115 * multiplier) + " g";
+      document.getElementById("sugar").innerText = (200 * multiplier) + " g";
+      document.getElementById("eggs").innerText = (2 * multiplier);
+      document.getElementById("cocoa").innerText = (35 * multiplier) + " g";
+      document.getElementById("flour").innerText = (65 * multiplier) + " g";
+      document.getElementById("chips").innerText = (90 * multiplier) + " g";
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+﻿/*change the colores, sizes and make the code prettier*/
+body {
+    background-color: linen;
+    color: saddlebrown;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav {
+    background-color: saddlebrown;
+    padding: 15px;
+    border-bottom: 4px solid chocolate;
+}
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+        nav a:hover {
+            color: wheat;
+        }
+
+#main_stuff{
+    width: 80%;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid tan;
+}
+
+#highlight-box {
+    background-color: cornsilk;
+    border: 2px dashed chocolate;
+    padding: 15px;
+    margin: 20px auto;
+    width: 70%;
+}
+
+#size-selector {
+    margin: 15px auto;
+}
+
+h1 {
+    color: brown;
+}
+
+h2 {
+    color: chocolate;
+}
+
+h3 {
+    color: sienna;
+}
+
+hr {
+    border: 1px solid tan;
+    width: 60%;
+    margin: 20px auto;
+}
+
+img {
+    border: 3px solid saddlebrown;
+    margin: 15px 0;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+}
+
+th, td {
+    border: 1px solid saddlebrown;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: wheat;
+    color: brown;
+}
+
+button {
+    background-color: chocolate;
+    color: white;
+    border: 2px solid saddlebrown;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+    button:hover {
+        background-color: saddlebrown;
+    }
