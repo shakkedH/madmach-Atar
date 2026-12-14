@@ -18,6 +18,8 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
+app.UseStaticFiles();
+
 Todo[] sampleTodos =
 [
     new(1, "Walk the dog"),
